@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Direction C — Monolith</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="board.css">
+<style>
+.ph{--bone:#E7E1D3;--umber:#21170F;--moss:#3C4630;--clay:#B24E2B;--sand:#CBB893;background:var(--bone);color:var(--umber);font-family:'Hanken'}
+.d{font-family:'Big Shoulders';font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-.005em}
+.k{font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.slab{position:absolute;left:0;right:0;padding:0 22px;display:flex;justify-content:space-between;align-items:flex-end}
+.slab .d{font-size:74px;white-space:nowrap}
+.slab .k{padding-bottom:12px;text-align:right;line-height:1.5}
+.s0{top:0;height:212px;background:var(--umber);color:var(--bone);padding-bottom:16px}
+.s0 .d{font-size:150px}
+.s1{top:212px;height:118px;background:var(--moss);color:var(--bone);padding-bottom:14px}
+.s2{top:330px;height:118px;background:var(--clay);color:var(--bone);padding-bottom:14px}
+.s3{top:448px;height:118px;background:var(--sand);padding-bottom:14px}
+.s4{top:566px;height:118px;padding-bottom:14px;border-bottom:2px solid var(--umber)}
+.s5{top:684px;height:160px;align-items:flex-start;padding-top:20px}
+.out{color:transparent;-webkit-text-stroke:1.6px var(--umber)}
+.poster{background:#2a1a10;color:var(--bone)}
+.poster svg{position:absolute;inset:0}
+.pt{position:absolute;left:20px;right:20px;bottom:150px}
+.pt .d{font-size:112px}
+.stamp{position:absolute;right:22px;top:70px;width:112px;height:112px;border:2px solid var(--bone);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg)}
+.pm{position:absolute;left:22px;right:22px;bottom:44px;display:flex;justify-content:space-between;border-top:2px solid var(--bone);padding-top:14px}
+.pm b{display:block;font-family:'Big Shoulders';font-weight:800;font-size:34px;margin-top:4px}
+.st{background:var(--moss);color:var(--bone)}
+.st .rom{position:absolute;top:120px;left:0;right:0;text-align:center;font-size:330px}
+.st .hd{position:absolute;top:66px;left:22px;right:22px;display:flex;justify-content:space-between}
+.st .nm{position:absolute;top:470px;left:22px;right:22px;font-size:64px}
+.st p{position:absolute;top:596px;left:22px;right:60px;font-size:16px;line-height:1.45}
+.prog{position:absolute;left:22px;right:22px;bottom:60px}
+.prog .bar{height:14px;border:2px solid var(--bone);margin-top:12px;position:relative}
+.prog .bar i{position:absolute;inset:0;right:42%;background:var(--bone)}
+.prog .lr{display:flex;justify-content:space-between}
+</style></head><body>
+<div class="board-h"><h1>C — Monolith</h1><p>Athletic poster. Earth-pigment colour fields, monumental condensed capitals, proof photography in duotone. The day is a stack of slabs; a locked standard becomes a solid field of colour.</p></div>
+<div class="row">
+<div class="col"><div class="ph">
+  <div class="slab s0"><span class="d">047</span><span class="k">Thu 03 Dec<br>3 of 5</span></div>
+  <div class="slab s1"><span class="d">Train</span><span class="k">58 min<br>Witnessed</span></div>
+  <div class="slab s2"><span class="d">Cold</span><span class="k">3 min<br>Witnessed</span></div>
+  <div class="slab s3"><span class="d">Read</span><span class="k">24 pages<br>Locked</span></div>
+  <div class="slab s4"><span class="d out">Deep work</span><span class="k">90 min<br>14:00</span></div>
+  <div class="slab s5"><span class="d out">Lights out</span><span class="k" style="padding-top:10px">22:30</span></div>
+</div><div class="cap">Today — slab stack</div></div>
+
+<div class="col"><div class="ph poster">
+  <svg viewBox="0 0 390 844"><defs><filter id="g"><feTurbulence baseFrequency=".8" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .8  0 0 0 0 .6  0 0 0 .14 0"/></filter></defs>
+   <rect width="390" height="844" fill="#8a3a1e"/><rect y="460" width="390" height="384" fill="#5c2513"/>
+   <rect x="0" y="130" width="390" height="8" fill="#a44a28"/><rect x="50" y="130" width="10" height="340" fill="#a44a28"/><rect x="330" y="130" width="10" height="340" fill="#a44a28"/>
+   <rect x="0" y="402" width="390" height="10" fill="#e0a37f"/>
+   <g fill="#2a1209"><circle cx="78" cy="406" r="96"/><circle cx="312" cy="406" r="96"/></g><g fill="#5c2513"><circle cx="78" cy="406" r="66"/><circle cx="312" cy="406" r="66"/></g><g fill="#2a1209"><circle cx="78" cy="406" r="56"/><circle cx="312" cy="406" r="56"/></g>
+   <rect width="390" height="844" filter="url(#g)"/><rect y="520" width="390" height="324" fill="#2a1209" opacity=".55"/></svg>
+  <div class="stamp k">Witnessed<br>M. Okafor<br>07:02</div>
+  <div class="pt"><div class="d">Trained.</div></div>
+  <div class="pm"><div><span class="k">Duration</span><b>58:12</b></div><div><span class="k">Volume</span><b>6 420 KG</b></div><div><span class="k">Day</span><b>047</b></div></div>
+</div><div class="cap">Proof — duotone poster</div></div>
+
+<div class="col"><div class="ph st">
+  <div class="hd"><span class="k">Standing</span><span class="k">Since 18 Oct</span></div>
+  <div class="d rom">III</div>
+  <div class="d nm">Iron</div>
+  <p>Forty consecutive days, nine in ten witnessed.</p>
+  <div class="prog"><div class="lr k"><span>IV — Steel</span><span>47 / 90 days</span></div><div class="bar"><i></i></div></div>
+</div><div class="cap">Standing — insignia poster</div></div>
+</div></body></html>

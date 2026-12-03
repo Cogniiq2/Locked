@@ -1,0 +1,2 @@
+{ "name": "Locked", "short_name": "Locked", "start_url": "/", "display": "standalone", "background_color": "#ECE8DF", "theme_color": "#ECE8DF",
+  "icons": [{ "src": "/mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }

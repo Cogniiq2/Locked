@@ -1,0 +1,8 @@
+@font-face{font-family:'Archivo Variable';font-style:normal;font-weight:100 900;font-stretch:62% 125%;src:url(../../node_modules/@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2) format('woff2-variations')}
+@font-face{font-family:'Big Shoulders';font-style:normal;font-weight:100 900;src:url(../../node_modules/@fontsource-variable/big-shoulders-display/files/big-shoulders-display-latin-wght-normal.woff2) format('woff2-variations')}
+@font-face{font-family:'Hanken';font-style:normal;font-weight:100 900;src:url(../../node_modules/@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2) format('woff2-variations')}
+@font-face{font-family:'Plex Mono';font-weight:400;src:url(../../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Plex Mono';font-weight:500;src:url(../../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Plex Cond';font-weight:400;src:url(../../node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Plex Cond';font-weight:500;src:url(../../node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Plex Cond';font-weight:600;src:url(../../node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-600-normal.woff2) format('woff2')}

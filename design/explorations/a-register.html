@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Direction A — Register</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="board.css">
+<style>
+.ph{--paper:#ECE8DF;--ink:#15140F;--mute:#7C776B;--hair:rgba(21,20,15,.16);--sig:#D2401F;background:var(--paper);color:var(--ink);font-family:'Archivo Variable'}
+.x{font-stretch:125%;font-weight:600;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase}
+.m{font-family:'Plex Mono';font-size:11px;letter-spacing:.02em}
+.top{position:absolute;top:62px;left:24px;right:24px;display:flex;justify-content:space-between}
+.mute{color:var(--mute)}
+/* insignia: two bars. top = your word, bottom = witness */
+.ins{display:grid;gap:4px;width:30px}
+.ins i{height:6px;border:1.5px solid var(--ink);display:block}
+.ins i.f{background:var(--ink)}
+.ins.brk i:last-child{border-color:var(--sig);background:linear-gradient(90deg,var(--sig) 0 38%,transparent 38% 62%,var(--sig) 62%)}
+/* today */
+.hero{position:absolute;top:104px;left:18px;right:24px}
+.num{font-stretch:62%;font-weight:800;font-size:246px;line-height:.78;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.hero .lab{position:absolute;right:0;bottom:8px;text-align:right;line-height:1.5}
+.dayrule{position:absolute;top:318px;left:24px;right:24px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.dayrule div{display:grid;gap:3px}
+.dayrule i{height:5px;border:1.5px solid var(--ink)}
+.dayrule i.f{background:var(--ink)}
+.reg{position:absolute;top:360px;left:24px;right:24px}
+.r{display:grid;grid-template-columns:30px 1fr auto;align-items:center;height:66px;border-top:1px solid var(--hair)}
+.r:last-child{border-bottom:1px solid var(--hair)}
+.r .t{font-size:17px;font-weight:500;letter-spacing:-.01em}
+.r .s{font-size:12px;color:var(--mute);margin-top:3px}
+.r.open .t{font-weight:400}
+.act{position:absolute;left:24px;right:24px;bottom:92px;height:58px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+.act b{font-size:16px;font-weight:500}
+.nav{position:absolute;left:24px;right:24px;bottom:34px;display:flex;justify-content:space-between;border-top:1px solid var(--hair);padding-top:14px}
+.nav span{position:relative;color:var(--mute)}
+.nav span.on{color:var(--ink)}
+.nav span.on:before{content:"";position:absolute;top:-16px;left:0;right:0;height:3px;background:var(--ink)}
+/* capture */
+.cam{background:#1b1a17;color:#ECE8DF}
+.cam svg.scene{position:absolute;inset:0}
+.crop{position:absolute;width:22px;height:22px;border:1.5px solid #ECE8DF}
+.slug{position:absolute;top:62px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-start}
+.slug .m{line-height:1.6;text-align:right;opacity:.85}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:214px;background:var(--paper);color:var(--ink);padding:22px 24px}
+.sheet h3{font-size:24px;font-weight:500;letter-spacing:-.02em;margin-top:8px}
+.hold{position:absolute;left:24px;right:24px;bottom:40px;height:64px;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center}
+.hold:before{content:"";position:absolute;left:0;top:0;bottom:0;width:58%;background:var(--ink)}
+.hold span{position:relative;mix-blend-mode:difference;color:#ECE8DF}
+/* record */
+.h1{position:absolute;top:104px;left:20px}
+.h1 .num{font-size:178px}
+.h1 sup{font-size:56px;font-weight:700;font-stretch:62%;vertical-align:top;position:relative;top:10px;left:4px}
+.strip{position:absolute;top:312px;left:24px;right:24px}
+.strip svg{display:block;margin-top:14px}
+.axis{display:flex;justify-content:space-between;margin-top:8px}
+.tbl{position:absolute;top:452px;left:24px;right:24px}
+.tr{display:grid;grid-template-columns:1fr 46px 92px;align-items:center;height:44px;border-top:1px solid var(--hair);font-size:14px}
+.tr .n{font-variant-numeric:tabular-nums;font-weight:600;text-align:right;padding-right:12px}
+.tr .b{height:6px;border:1.5px solid var(--ink);position:relative}
+.tr .b i{position:absolute;inset:0;background:var(--ink)}
+.pairs{position:absolute;left:24px;right:24px;bottom:92px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);padding-top:12px}
+.pairs b{display:block;font-stretch:62%;font-weight:700;font-size:34px;letter-spacing:-.01em;margin-top:6px}
+.pairs b small{font-size:15px;font-weight:600;margin-left:2px}
+</style></head><body>
+<div class="board-h"><h1>A — Register</h1><p>Swiss editorial ledger. Paper ground, ink, one signal red. No cards: hairlines, columns and one monumental numeral. Status is a two-bar insignia — your word above, your witness's below.</p></div>
+<div class="row">
+<div class="col"><div class="ph">
+  <div class="top"><span class="x">Thu 03.12</span><span class="x mute">3 of 5 locked</span></div>
+  <div class="hero"><div class="num">047</div><div class="lab x">Days<br>unbroken</div></div>
+  <div class="dayrule"><div><i class="f"></i><i class="f"></i></div><div><i class="f"></i><i class="f"></i></div><div><i class="f"></i><i></i></div><div><i></i><i></i></div><div><i></i><i></i></div></div>
+  <div class="reg">
+    <div class="r"><span class="m mute">01</span><div><div class="t">Train</div><div class="s">Lower body · 58 min · 06:10</div></div><div class="ins"><i class="f"></i><i class="f"></i></div></div>
+    <div class="r"><span class="m mute">02</span><div><div class="t">Cold exposure</div><div class="s">3 min · 07:14</div></div><div class="ins"><i class="f"></i><i class="f"></i></div></div>
+    <div class="r"><span class="m mute">03</span><div><div class="t">Read</div><div class="s">24 pages · awaiting witness</div></div><div class="ins"><i class="f"></i><i></i></div></div>
+    <div class="r open"><span class="m mute">04</span><div><div class="t">Deep work</div><div class="s">90 min · due 14:00</div></div><div class="ins"><i></i><i></i></div></div>
+    <div class="r open"><span class="m mute">05</span><div><div class="t">Lights out</div><div class="s">By 22:30</div></div><div class="ins"><i></i><i></i></div></div>
+  </div>
+  <div class="act"><b>Begin deep work</b><span class="x">90:00</span></div>
+  <div class="nav"><span class="x on">Today</span><span class="x">Record</span><span class="x">Witness</span><span class="x">Standing</span></div>
+</div><div class="cap">Today — the register</div></div>
+
+<div class="col"><div class="ph cam">
+  <svg class="scene" viewBox="0 0 390 844"><defs><filter id="g"><feTurbulence baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .09 0"/></filter><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3731"/><stop offset="1" stop-color="#211f1b"/></linearGradient></defs>
+    <rect width="390" height="844" fill="#2b2925"/><rect y="430" width="390" height="414" fill="url(#fl)"/>
+    <rect x="0" y="120" width="390" height="6" fill="#3d3a34"/><rect x="60" y="120" width="8" height="320" fill="#3d3a34"/><rect x="322" y="120" width="8" height="320" fill="#3d3a34"/>
+    <rect x="20" y="378" width="350" height="9" fill="#8d877a"/>
+    <g fill="#12110f"><circle cx="92" cy="382" r="82"/><circle cx="298" cy="382" r="82"/></g><g fill="#2b2925"><circle cx="92" cy="382" r="58"/><circle cx="298" cy="382" r="58"/></g><g fill="#12110f"><circle cx="92" cy="382" r="50"/><circle cx="298" cy="382" r="50"/></g><g fill="#8d877a"><circle cx="92" cy="382" r="9"/><circle cx="298" cy="382" r="9"/></g>
+    <rect width="390" height="844" filter="url(#g)"/></svg>
+  <div class="crop" style="left:24px;top:150px;border-right:0;border-bottom:0"></div><div class="crop" style="right:24px;top:150px;border-left:0;border-bottom:0"></div>
+  <div class="crop" style="left:24px;top:580px;border-right:0;border-top:0"></div><div class="crop" style="right:24px;top:580px;border-left:0;border-top:0"></div>
+  <div class="slug"><span class="x">Proof 01 — Train</span><span class="m">03.12.2026<br>06:58:14 CET</span></div>
+  <div class="sheet"><span class="x mute">Entry 01 of 05</span><h3>Lower body, 58 min</h3>
+    <div class="hold"><span class="x">Hold to lock</span></div></div>
+</div><div class="cap">Proof — hold to lock</div></div>
+
+<div class="col"><div class="ph">
+  <div class="top"><span class="x">Record</span><span class="x mute">Last 90 days</span></div>
+  <div class="h1"><span class="num">94</span><sup>%</sup></div>
+  <div class="strip"><span class="x">Adherence by day</span><svg id="s" width="342" height="64"></svg><div class="axis m mute"><span>05.09</span><span>19.10</span><span>03.12</span></div></div>
+  <div class="tbl">
+    <div class="tr"><span>Train</span><span class="n">97</span><div class="b"><i style="right:3%"></i></div></div>
+    <div class="tr"><span>Cold exposure</span><span class="n">99</span><div class="b"><i style="right:1%"></i></div></div>
+    <div class="tr"><span>Read</span><span class="n">92</span><div class="b"><i style="right:8%"></i></div></div>
+    <div class="tr"><span>Deep work</span><span class="n">88</span><div class="b"><i style="right:12%"></i></div></div>
+    <div class="tr" style="border-bottom:1px solid var(--hair)"><span>Lights out</span><span class="n">81</span><div class="b"><i style="right:19%"></i></div></div>
+  </div>
+  <div class="pairs"><div><span class="x mute">Focus</span><b>61<small>h</small></b></div><div><span class="x mute">Volume</span><b>148<small>t</small></b></div><div><span class="x mute">Witnessed</span><b>91<small>%</small></b></div></div>
+  <div class="nav"><span class="x">Today</span><span class="x on">Record</span><span class="x">Witness</span><span class="x">Standing</span></div>
+</div><div class="cap">Record — 90-day strip</div></div>
+</div>
+<script>
+const s=document.getElementById('s');let h='',r=7;const rnd=()=>(r=(r*16807)%2147483647)/2147483647;
+for(let i=0;i<90;i++){const x=i*3.8;const v=rnd();const brk=(i==23||i==42);const hh=brk?0:(v>.3?52:v>.1?42:31);
+ h+=brk?`<rect x="${x}" y="56" width="2.2" height="8" fill="#D2401F"/>`:`<rect x="${x}" y="${52-hh}" width="2.2" height="${hh}" fill="#15140F"/>`}
+h+=`<rect x="0" y="53.2" width="342" height="1" fill="rgba(21,20,15,.3)"/>`;s.innerHTML=h;
+</script></body></html>

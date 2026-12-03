@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Direction B — Chronograph</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="board.css">
+<style>
+.ph{--bg:#0F1011;--pan:#17191B;--line:#2A2D30;--tx:#E8E5DE;--mute:#8A8C8D;--amb:#E9A23B;background:var(--bg);color:var(--tx);font-family:'Plex Cond'}
+.m{font-family:'Plex Mono';font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.mute{color:var(--mute)}
+.top{position:absolute;top:62px;left:24px;right:24px;display:flex;justify-content:space-between}
+.dial{position:absolute;top:96px;left:20px}
+.ctr{position:absolute;top:96px;left:20px;width:350px;height:350px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ctr b{font-size:92px;font-weight:500;line-height:.9;letter-spacing:-.03em}
+.ctr b em{font-style:normal;color:var(--mute);font-weight:400}
+.list{position:absolute;top:468px;left:20px;right:20px;display:grid;gap:6px}
+.it{background:var(--pan);height:50px;display:grid;grid-template-columns:54px 1fr auto;align-items:center;padding:0 14px;border-left:2px solid var(--line)}
+.it.d{border-left-color:var(--amb)}
+.it span.t{font-size:16px;font-weight:500}
+.nav{position:absolute;left:0;right:0;bottom:0;height:96px;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:flex-start;padding:16px 20px 0}
+.nav i{width:22px;height:22px;border:1.5px solid var(--mute);display:block}
+.nav i.c{width:54px;height:54px;border-radius:50%;border:1.5px solid var(--amb);margin-top:-16px;position:relative}
+.nav i.c:after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--amb)}
+.nav i.r{border-radius:50%}.nav i.on{border-color:var(--tx)}
+.big{position:absolute;top:150px;left:20px}
+.bigc{position:absolute;top:150px;left:20px;width:350px;height:350px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.bigc b{font-family:'Plex Mono';font-weight:400;font-size:66px;letter-spacing:-.04em}
+.ttl{position:absolute;top:96px;left:24px;right:24px;text-align:center;font-size:20px;font-weight:500}
+.ro{position:absolute;top:540px;left:20px;right:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.ro div{background:var(--pan);padding:14px}
+.ro b{display:block;font-size:26px;font-weight:500;margin-top:8px}
+.btns{position:absolute;bottom:60px;left:20px;right:20px;display:grid;grid-template-columns:1fr 2fr;gap:6px}
+.btns div{height:58px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.btns div:last-child{background:var(--tx);color:var(--bg);border:0}
+.g3{position:absolute;top:104px;left:20px;right:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.g3 div{background:var(--pan);padding:14px 10px 12px;text-align:center}
+.g3 b{display:block;font-size:22px;font-weight:500;margin-top:-58px;margin-bottom:38px}
+.wk{position:absolute;top:286px;left:20px;right:20px;background:var(--pan);padding:16px}
+.wk2{position:absolute;top:520px;left:20px;right:20px;background:var(--pan);padding:16px}
+.lr{display:flex;justify-content:space-between;align-items:baseline}
+.lr b{font-size:30px;font-weight:500}
+</style></head><body>
+<div class="board-h"><h1>B — Chronograph</h1><p>Machined instrument. Graphite ground, amber signal, a 24-hour dial as the single hub: each standard is an arc at its hour. Mono readouts, panel modules, a hardware-style capture control.</p></div>
+<div class="row">
+<div class="col"><div class="ph">
+  <div class="top"><span class="m">Thu 03 Dec</span><span class="m mute">Day 047</span></div>
+  <svg class="dial" id="d1" width="350" height="350" viewBox="-175 -175 350 350"></svg>
+  <div class="ctr"><b>3<em>/5</em></b><span class="m mute" style="margin-top:10px">Locked · 06:42</span></div>
+  <div class="list">
+    <div class="it d"><span class="m mute">06:10</span><span class="t">Train</span><span class="m" style="color:var(--amb)">Witnessed</span></div>
+    <div class="it d"><span class="m mute">07:14</span><span class="t">Cold exposure</span><span class="m" style="color:var(--amb)">Witnessed</span></div>
+    <div class="it d"><span class="m mute">07:40</span><span class="t">Read</span><span class="m">Locked</span></div>
+    <div class="it"><span class="m mute">14:00</span><span class="t">Deep work</span><span class="m mute">Open</span></div>
+    <div class="it"><span class="m mute">22:30</span><span class="t">Lights out</span><span class="m mute">Open</span></div>
+  </div>
+  <div class="nav"><i class="on"></i><i class="r"></i><i class="c"></i><i class="r"></i><i></i></div>
+</div><div class="cap">Today — 24-hour dial</div></div>
+
+<div class="col"><div class="ph">
+  <div class="top"><span class="m mute">Focus session</span><span class="m mute">04 / 05</span></div>
+  <div class="ttl">Deep work</div>
+  <svg class="big" id="d2" width="350" height="350" viewBox="-175 -175 350 350"></svg>
+  <div class="bigc"><b>52:18</b><span class="m mute">Remaining of 90:00</span></div>
+  <div class="ro"><div><span class="m mute">Elapsed</span><b>37:42</b></div><div><span class="m mute">Breaks</span><b>0</b></div><div><span class="m mute">Ends</span><b>15:32</b></div></div>
+  <div class="btns"><div class="m">Abandon</div><div class="m">Pause</div></div>
+</div><div class="cap">Focus — countdown ring</div></div>
+
+<div class="col"><div class="ph">
+  <div class="top"><span class="m">Analytics</span><span class="m mute">90 D</span></div>
+  <div class="g3" id="g3"></div>
+  <div class="wk"><div class="lr"><span class="m mute">Adherence / week</span><b>94%</b></div><svg id="w1" width="318" height="120" style="margin-top:14px;display:block"></svg></div>
+  <div class="wk2"><div class="lr"><span class="m mute">Focus hours / week</span><b>61.5 h</b></div><svg id="w2" width="318" height="120" style="margin-top:14px;display:block"></svg></div>
+  <div class="nav"><i></i><i class="r on"></i><i class="c"></i><i class="r"></i><i></i></div>
+</div><div class="cap">Analytics — gauges &amp; modules</div></div>
+</div>
+<script>
+const P=(a,r)=>[Math.sin(a)*r,-Math.cos(a)*r];
+const arc=(a0,a1,r)=>{const[x0,y0]=P(a0,r),[x1,y1]=P(a1,r);return`M${x0} ${y0}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1}`};
+const T=h=>h/24*Math.PI*2;
+let h='';for(let i=0;i<96;i++){const a=i/96*Math.PI*2,[x0,y0]=P(a,170),[x1,y1]=P(a,i%4?164:158);h+=`<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="${i%4?'#3a3d40':'#8A8C8D'}" stroke-width="1"/>`}
+[[0,'00'],[6,'06'],[12,'12'],[18,'18']].forEach(([hr,l])=>{const[x,y]=P(T(hr),144);h+=`<text x="${x}" y="${y+4}" text-anchor="middle" fill="#8A8C8D" font-family="Plex Mono" font-size="10">${l}</text>`});
+h+=`<circle r="124" fill="none" stroke="#2A2D30" stroke-width="10"/>`;
+[[6.1,7.1,1],[7.2,7.5,1],[7.6,8.1,1],[14,15.5,0],[22.2,22.7,0]].forEach(([a,b,d])=>{h+=`<path d="${arc(T(a),T(b),124)}" fill="none" stroke="${d?'#E9A23B':'#8A8C8D'}" stroke-width="10"/>`});
+const[hx,hy]=P(T(6.7),172),[ix,iy]=P(T(6.7),104);h+=`<line x1="${ix}" y1="${iy}" x2="${hx}" y2="${hy}" stroke="#E8E5DE" stroke-width="1.5"/>`;
+d1.innerHTML=h;
+h='';for(let i=0;i<90;i++){const a=i/90*Math.PI*2,[x0,y0]=P(a,170),[x1,y1]=P(a,150);h+=`<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="${i<38?'#E9A23B':'#34373a'}" stroke-width="2.4"/>`}
+h+=`<circle r="136" fill="none" stroke="#2A2D30" stroke-width="1"/>`;d2.innerHTML=h;
+g3.innerHTML=[['Adherence','94%',.94],['Witnessed','91%',.91],['Streak','47',.52]].map(([l,v,p])=>`<div><svg width="96" height="96" viewBox="-48 -48 96 96"><path d="${arc(-2.3,2.3,40)}" fill="none" stroke="#2A2D30" stroke-width="5"/><path d="${arc(-2.3,-2.3+4.6*p,40)}" fill="none" stroke="#E9A23B" stroke-width="5"/></svg><b>${v}</b><span class="m mute">${l}</span></div>`).join('');
+const bars=(el,vals,max)=>{el.innerHTML=vals.map((v,i)=>`<rect x="${i*24.6}" y="${120-v/max*112}" width="18" height="${v/max*112}" fill="${i==12?'#E9A23B':'#5b5e61'}"/>`).join('')};
+bars(w1,[86,91,100,97,89,71,94,100,97,91,94,100,96],100);bars(w2,[4.5,5,6,5.5,4,2.5,5,6.5,6,4.5,5,5.5,4.5],7);
+</script></body></html>
